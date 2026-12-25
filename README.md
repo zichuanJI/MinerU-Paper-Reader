@@ -289,4 +289,4 @@ temp/runs/<timestamp>-<paper-name>/
 
 ## 许可证
 
-zichuanJI 在本项目中的原创代码和文档采用 [MITNC-1.0](LICENSE)。其他作者的贡献由各自的权利人授权。仓库内附的 [md-translator](external/md-translator/LICENSE) 保留原 MIT 许可证。
+zichuanJI 在本项目中的原创代码和文档采用 [MITNC-1.1](LICENSE)。其他作者的贡献由各自的权利人授权。仓库内附的 [md-translator](external/md-translator/LICENSE) 保留原 MIT 许可证。
